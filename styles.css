@@ -202,7 +202,7 @@ body {
 
 /* Minimal stats row */
 .hero-stats {
-  text-align: center;
+  text-align: center;  
   display: grid;
   grid-template-columns: repeat(3, minmax(160px, 1fr));
   gap: 12px;
@@ -659,27 +659,19 @@ textarea:focus {
 }
 
 /* Map */
-.map {
-  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.05);
-}
+.map{ box-shadow: 0 8px 18px rgba(15,23,42,.05); }
 
-.map-wrap {
-  display: grid;
+.map-wrap{
+  display:grid;
   gap: 8px;
 }
 
-.map {
+.map{
   border-radius: 14px;
   overflow: hidden;
-  border: 1px solid rgba(22, 163, 74, 0.18);
+  border: 1px solid rgba(22,163,74,.18);
   background: #fff;
 }
 
-.map iframe {
-  height: 220px;
-}
-@media (max-width: 900px) {
-  .map iframe {
-    height: 200px;
-  }
-}
+.map iframe{ height: 220px; }
+@media (max-width: 900px){ .map iframe{ height: 200px; } }

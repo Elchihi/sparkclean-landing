@@ -3,6 +3,7 @@
 Minimal, responsive landing page for a cleaning service built with **HTML, CSS, and JavaScript**.
 
 ## Features
+
 - Responsive layout (mobile-first)
 - Mobile menu
 - Services / Pricing / Reviews sections
@@ -11,9 +12,11 @@ Minimal, responsive landing page for a cleaning service built with **HTML, CSS, 
 - Embedded Google Maps location
 
 ## Tech Stack
+
 - HTML
 - CSS
 - JavaScript
 
 ## Live Demo
-(put your Netlify link here)
+
+https://sparkclean.netlify.app/
